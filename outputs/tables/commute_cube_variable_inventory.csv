@@ -1,0 +1,33 @@
+dimension,year,source_file,source_variable,availability,notes
+sex,2010,02_CAPITULO_200.sav,P204,Disponible,Sexo de la persona
+sex,2024,V_ENUT2024_200.dta,P204,Disponible,Sexo de la persona
+area_group,2010,02_CAPITULO_200.sav,AREA,Disponible,Area urbano/rural
+area_group,2024,V_ENUT2024_200.dta,AREA,Disponible,Area urbano/rural
+age,2010,02_CAPITULO_200.sav,P205,Disponible,Edad en anos cumplidos
+age,2024,V_ENUT2024_200.dta,P205_A,Disponible,Edad en anos cumplidos
+education_level,2010,02_CAPITULO_200.sav,P209,Disponible,Nivel educativo armonizado
+education_level,2024,V_ENUT2024_700_800_900.dta,P766,Disponible,Nivel educativo armonizado
+region_group,2010,02_CAPITULO_200.sav,region,Disponible,Resto Costa/Sierra/Selva/Lima
+region_group,2024,V_ENUT2024_200.dta,REG_NAT,Disponible,Resto Costa/Sierra/Selva/Lima
+department,2010,,,No disponible,No identificado en modulos usados
+department,2024,V_ENUT2024_200.dta,NOMBREDD,Disponible,Departamento
+province,2010,,,No disponible,No identificado en modulos usados
+province,2024,V_ENUT2024_200.dta,NOMBREPP,Disponible,Provincia
+district,2010,,,No disponible,No identificado en modulos usados
+district,2024,V_ENUT2024_200.dta,NOMBREDI,Disponible,Distrito
+ubigeo,2010,,,No disponible,No identificado en modulos usados
+ubigeo,2024,V_ENUT2024_200.dta,UBIGEO,Disponible,Ubigeo
+economic_sector,2010,06_CAPITULO_600.sav,P607_A_COD,Disponible,Codigo CIIU proxificado a grupo
+economic_sector,2024,V_ENUT2024_700_800_900.dta,P709_POD,Disponible,Codigo CIIU proxificado a grupo
+firm_size,2010,,,No disponible,No variable comparable encontrada
+firm_size,2024,V_ENUT2024_700_800_900.dta,P717/P717A,Disponible,Tamano de empresa
+contract_type,2010,,,No disponible,No variable comparable encontrada
+contract_type,2024,V_ENUT2024_700_800_900.dta,P715A/P715,Disponible,Tipo de contrato/acuerdo
+labor_income_monthly,2010,06_CAPITULO_600.sav,P615A/P616A/P617A,Proxy,Ingreso laboral mensual aproximado
+labor_income_monthly,2024,V_ENUT2024_700_800_900.dta,P742/P739_1/P748,Proxy,Ingreso laboral mensual aproximado
+income_decile,2010,Derivado,labor_income_monthly,Derivado,Deciles no ponderados por anio
+income_decile,2024,Derivado,labor_income_monthly,Derivado,Deciles no ponderados por anio
+commute_weekday_hours,2010,06_CAPITULO_600.sav,P610/P613,Disponible,Promedio diario L-V
+commute_weekday_hours,2024,V_ENUT2024_600.dta,P600_DSEM_ACT1 + CAUTAL 14,Disponible,Bloques de 10 min
+commute_weekend_hours,2010,06_CAPITULO_600.sav,P610/P613,Disponible,Promedio diario S-D
+commute_weekend_hours,2024,V_ENUT2024_600.dta,P600_SAB_ACT1/P600_DOM_ACT1 + CAUTAL 14,Disponible,Promedio sobre dias positivos

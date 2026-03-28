@@ -1,0 +1,19 @@
+harmonized_column,source_2010,source_2024,harmonization_rule
+sex,P204,P204,"Map 1=Hombre, 2=Mujer"
+area_group,AREA,AREA,"Map 1=Urbano, 2=Rural"
+age,P205,P205_A,Edad en anos
+age_group,Derivado de age,Derivado de age,"12-17, 18-24, 25-34, 35-44, 45-54, 55-64, 65+"
+region_group,region,REG_NAT,"Map a Resto Costa, Sierra, Selva, Lima Metropolitana"
+education_level,P209,P766,Colapsado a categorias armonizadas
+economic_sector_code,P607_A_COD,P709_POD,Codigo sector economico
+economic_sector_group,Derivado de P607_A_COD,Derivado de P709_POD,Agrupa por rangos CIIU
+firm_size,NA,P717/P717A,No comparable en 2010
+contract_type,NA,P715A/P715,No comparable en 2010
+labor_income_monthly,P615A/P616A + P617A,P742 o P739_1 + P748,Proxy de ingreso laboral mensual
+income_decile,Derivado,Derivado,Deciles no ponderados dentro de cada anio
+commute_weekday_minutes,P610/P613 diario,Diario 600 + CAUTAL 14,Tiempo promedio diario
+commute_weekend_minutes,P610/P613 diario,Promedio sobre sabado/domingo con desplazamiento positivo,Tiempo promedio diario
+weekday_weight_num,Derivado de commute_weekday_hours * expanded_cases,Derivado de commute_weekday_hours * expanded_cases,"Numerador ponderado para Cuadro 1, solo commute_weekday_hours > 0"
+weekday_weight_den,Derivado de expanded_cases,Derivado de expanded_cases,"Denominador ponderado para Cuadro 1, solo commute_weekday_hours > 0"
+weekend_weight_num,Derivado de commute_weekend_hours * expanded_cases,Derivado de commute_weekend_hours * expanded_cases,"Numerador ponderado para Cuadro 1, solo commute_weekend_hours > 0"
+weekend_weight_den,Derivado de expanded_cases,Derivado de expanded_cases,"Denominador ponderado para Cuadro 1, solo commute_weekend_hours > 0"

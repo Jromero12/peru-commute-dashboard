@@ -1,0 +1,36 @@
+column_name,description
+person_id,Identificador armonizado de persona por anio
+year,Anio de la ENUT
+expanded_cases,Factor de expansion para agregaciones ponderadas
+is_worker,Indicador de ocupado
+sex,Sexo armonizado
+age,Edad en anos
+age_group,Rango de edad
+area_group,Urbano o Rural
+region_group,"Resto Costa, Sierra, Selva o Lima Metropolitana"
+department,"Departamento, disponible en 2024"
+province,"Provincia, disponible en 2024"
+district,"Distrito, disponible en 2024"
+ubigeo,"Ubigeo, disponible en 2024"
+education_level,Nivel educativo armonizado
+occupation_status,Categoria ocupacional armonizada
+occupation_status_code,Codigo raw de categoria ocupacional
+economic_sector_code,Codigo raw del sector economico
+economic_sector_group,Grupo amplio del sector economico
+firm_size,Tamano de empresa armonizado
+firm_size_code,Codigo raw de tamano de empresa
+contract_type,Tipo de contrato/acuerdo armonizado
+contract_type_code,Codigo raw de contrato
+labor_income_monthly,Proxy de ingreso laboral mensual
+income_decile,Decil de ingreso dentro de anio
+commute_weekday_minutes,Minutos promedio diarios de traslado al trabajo L-V
+commute_weekday_hours,Horas promedio diarias de traslado al trabajo L-V
+commute_weekend_minutes,Minutos promedio diarios de traslado al trabajo fin de semana
+commute_weekend_hours,Horas promedio diarias de traslado al trabajo fin de semana
+weekday_weight_num,Numerador ponderado para Cuadro 1: commute_weekday_hours * expanded_cases si weekday > 0
+weekday_weight_den,Denominador ponderado para Cuadro 1: expanded_cases si weekday > 0
+weekend_weight_num,Numerador ponderado para Cuadro 1: commute_weekend_hours * expanded_cases si weekend > 0
+weekend_weight_den,Denominador ponderado para Cuadro 1: expanded_cases si weekend > 0
+has_weekday_commute,Indicador de desplazamiento positivo en dias de semana
+has_weekend_commute,Indicador de desplazamiento positivo en fin de semana
+source_year_note,Nota sobre la fuente/origen del anio
