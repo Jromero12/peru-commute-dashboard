@@ -17,7 +17,7 @@ CUBE_PATH = PROJECT_ROOT / "data" / "processed" / "commute_cube_person.csv"
 TABLE1_PATH = PROJECT_ROOT / "outputs" / "tables" / "table1_replicated.csv"
 DICT_PATH = PROJECT_ROOT / "outputs" / "tables" / "commute_cube_data_dictionary.csv"
 
-REPO_URL = "Repositorio pendiente de publicacion"
+REPO_URL = "https://github.com/Jromero12/peru-commute-dashboard"
 PAPER_URL = "https://www.bcrp.gob.pe/docs/Publicaciones/Documentos-de-Trabajo/2025/documento-de-trabajo-009-2025.pdf"
 
 AZUL_2010 = "#0A2540"
