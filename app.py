@@ -103,7 +103,7 @@ LIMA_DISTRICT_COORDS = {
     "LIMA": (-12.046, -77.043),
 }
 
-st.set_page_config(page_title="Tiempo de traslado al trabajo en Peru", layout="wide")
+st.set_page_config(page_title="Tiempo de traslado al trabajo en Perú", layout="wide")
 
 # ==============================
 # Estilos
@@ -458,13 +458,13 @@ overview_df = table1.loc[table1["category"].isin(overview_categories)].copy()
 with st.container():
     st.markdown('<div class="hero-wrap">', unsafe_allow_html=True)
     st.markdown('<div class="hero-kicker">Tiempo, ciudad y trabajo</div>', unsafe_allow_html=True)
-    st.markdown('<div class="hero-title">No es solo trafico.<br>Es tiempo de vida que se va.</div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero-title">No es solo tráfico.<br>Es tiempo de vida que se va.</div>', unsafe_allow_html=True)
     st.markdown(
-        '<div class="hero-subtitle">Entre 2010 y 2024, el tiempo promedio de traslado al trabajo en Peru aumento con fuerza. En Lima, esa presion se vuelve aun mas visible: no solo moldea la movilidad, tambien redefine el costo cotidiano de trabajar, coordinar y volver a casa.</div>',
+        '<div class="hero-subtitle">Entre 2010 y 2024, el tiempo promedio de traslado al trabajo en Perú aumentó con fuerza. En Lima, esa presión se vuelve aún más visible: no solo moldea la movilidad, también redefine el costo cotidiano de trabajar, coordinar y volver a casa.</div>',
         unsafe_allow_html=True,
     )
     st.markdown(
-        '<div class="hero-quote">Cuando el viaje diario se alarga, la ciudad deja de ser solo un espacio de circulacion. Se convierte en una friccion constante sobre el tiempo, el bienestar y la vida cotidiana.</div>',
+        '<div class="hero-quote">Cuando el viaje diario se alarga, la ciudad deja de ser solo un espacio de circulación. Se convierte en una fricción constante sobre el tiempo, el bienestar y la vida cotidiana.</div>',
         unsafe_allow_html=True,
     )
     st.markdown('</div>', unsafe_allow_html=True)
@@ -487,8 +487,8 @@ st.markdown('<div class="soft-divider"></div>', unsafe_allow_html=True)
 with st.container():
     section_intro(
         "La evidencia central",
-        "El traslado al trabajo se alargo",
-        "La senal es clara: el tiempo de viaje crecio entre 2010 y 2024. No ocurre con la misma intensidad en todos los grupos, pero la direccion es la misma.",
+        "El traslado al trabajo se alargó",
+        "La señal es clara: el tiempo de viaje creció entre 2010 y 2024. No ocurre con la misma intensidad en todos los grupos, pero la dirección es la misma.",
     )
 
     compare_mode = st.selectbox("Mirada", ["Semana", "Fin de semana"], index=0)
@@ -510,8 +510,8 @@ with st.container():
         color="year",
         barmode="group",
         color_discrete_map={"2010": AZUL_2010, "2024": MORADO_2024},
-        labels={"category": "", "hours": "Horas por dia", "year": ""},
-        title="Mas tiempo para llegar al trabajo",
+        labels={"category": "", "hours": "Horas por día", "year": ""},
+        title="Más tiempo para llegar al trabajo",
     )
     fig_main.update_traces(marker_line_width=0)
     for _, row in overview_df.iterrows():
@@ -533,13 +533,13 @@ st.markdown('<div class="soft-divider"></div>', unsafe_allow_html=True)
 with st.container():
     section_intro(
         "Lo que significa",
-        "Moverse cuesta mas",
-        "No es solo un problema de transito. Cuando el trayecto diario se alarga, tambien se encarece el tiempo que queda para descansar, cuidar, estudiar o simplemente ordenar mejor la vida cotidiana.",
+        "Moverse cuesta más",
+        "No es solo un problema de tránsito. Cuando el trayecto diario se alarga, también se encarece el tiempo que queda para descansar, cuidar, estudiar o simplemente ordenar mejor la vida cotidiana.",
     )
     st.markdown(
         '''
         <div class="editorial-note">
-        En una ciudad como Lima, este aumento no se vive como una estadistica abstracta. Se vive como salidas mas tempranas, retornos mas tarde y menos margen para casi todo lo que ocurre fuera del trabajo.
+        En una ciudad como Lima, este aumento no se vive como una estadística abstracta. Se vive como salidas más tempranas, retornos más tarde y menos margen para casi todo lo que ocurre fuera del trabajo.
         </div>
         ''',
         unsafe_allow_html=True,
@@ -554,16 +554,16 @@ with st.container():
     section_intro(
         "La desigualdad del trayecto",
         "La ciudad no se mueve igual para todos",
-        "La exploracion aqui es guiada y breve. La idea no es abrir un panel tecnico, sino dejar ver donde se concentra una mayor carga de tiempo.",
+        "La exploración aquí es guiada y breve. La idea no es abrir un panel técnico, sino dejar ver dónde se concentra una mayor carga de tiempo.",
     )
 
     f1, f2, f3, f4 = st.columns(4)
     with f1:
-        years = st.multiselect("Ano", sorted(cube["year"].dropna().unique()), default=[2024])
+        years = st.multiselect("Año", sorted(cube["year"].dropna().unique()), default=[2024])
     with f2:
         sex_filter = st.multiselect("Sexo", sorted(cube["sex"].dropna().unique()), default=sorted(cube["sex"].dropna().unique()))
     with f3:
-        area_filter = st.multiselect("Ambito", sorted(cube["area_group"].dropna().unique()), default=sorted(cube["area_group"].dropna().unique()))
+        area_filter = st.multiselect("Ámbito", sorted(cube["area_group"].dropna().unique()), default=sorted(cube["area_group"].dropna().unique()))
     with f4:
         metric_filter = st.selectbox("Bloque", ["Semana", "Fin de semana"], index=0)
 
@@ -603,7 +603,7 @@ with st.container():
             orientation="h",
             color_discrete_sequence=[AZUL_MEDIO],
             labels={"hours": f"Horas ({metric_filter.lower()})", "economic_sector_group": "Sector"},
-            title="Algunos sectores cargan mas tiempo",
+            title="Algunos sectores cargan más tiempo",
         )
         fig_sector.update_traces(marker_line_width=0)
         fig_sector = style_figure(fig_sector)
@@ -616,9 +616,9 @@ st.markdown('<div class="soft-divider"></div>', unsafe_allow_html=True)
 # ==============================
 with st.container():
     section_intro(
-        "La geografia del problema",
-        "Lima concentra la presion",
-        "La geografia disponible en la base publica permite ver el patron departamental de 2024. Debajo, una vista distrital de Lima Metro ayuda a bajar un nivel mas y ver donde el tiempo de traslado es mas exigente.",
+        "La geografía del problema",
+        "Lima concentra la presión",
+        "La geografía disponible en la base pública permite ver el patrón departamental de 2024. Debajo, una vista distrital de Lima Metro ayuda a bajar un nivel más y ver dónde el tiempo de traslado es más exigente.",
     )
 
     geo = cube.loc[cube["year"].eq(2024)].copy()
@@ -650,7 +650,7 @@ with st.container():
             hover_name="department",
             hover_data={"weekday_hours": ":.2f", "expanded_cases": ":,.0f", "lat": False, "lon": False},
             labels={"weekday_hours": "Horas en semana"},
-            title="Peru, con una intensidad visible alrededor de Lima",
+            title="Perú, con una intensidad visible alrededor de Lima",
         )
         fig_map.update_geos(
             projection_type="mercator",
@@ -675,11 +675,11 @@ with st.container():
 
     with geo_right:
         fig_lima = px.bar(
-            pd.DataFrame({"grupo": ["Lima Metro", "Resto del pais"], "horas": [lima_hours, rest_hours]}),
+            pd.DataFrame({"grupo": ["Lima Metro", "Resto del país"], "horas": [lima_hours, rest_hours]}),
             x="grupo",
             y="horas",
             color="grupo",
-            color_discrete_map={"Lima Metro": MORADO_2024, "Resto del pais": AZUL_2010},
+            color_discrete_map={"Lima Metro": MORADO_2024, "Resto del país": AZUL_2010},
             labels={"grupo": "", "horas": "Horas en semana"},
             title="Lima carga un peso mayor",
         )
@@ -698,7 +698,7 @@ with st.container():
         st.markdown(
             f'''
             <div class="editorial-note">
-            En 2024, el promedio ponderado de traslado en dias de semana es <b>{lima_hours:.2f} horas</b> en Lima Metro frente a <b>{rest_hours:.2f} horas</b> en el resto del pais. El problema es nacional, pero su intensidad se ve con mas claridad alrededor de la capital.
+            En 2024, el promedio ponderado de traslado en días de semana es <b>{lima_hours:.2f} horas</b> en Lima Metro frente a <b>{rest_hours:.2f} horas</b> en el resto del país. El problema es nacional, pero su intensidad se ve con más claridad alrededor de la capital.
             </div>
             ''',
             unsafe_allow_html=True,
@@ -706,7 +706,7 @@ with st.container():
 
     st.markdown('<div class="subtle-block-title">Lima, distrito por distrito</div>', unsafe_allow_html=True)
     st.markdown(
-        '<div class="subtle-block-copy">Una vista mas cercana ayuda a identificar donde el costo cotidiano del trayecto se vuelve mas exigente dentro de Lima Metropolitana.</div>',
+        '<div class="subtle-block-copy">Una vista más cercana ayuda a identificar dónde el costo cotidiano del trayecto se vuelve más exigente dentro de Lima Metropolitana.</div>',
         unsafe_allow_html=True,
     )
     lima_districts = geo.loc[geo["district"].isin(LIMA_DISTRICT_COORDS.keys())].copy()
@@ -752,7 +752,7 @@ with st.container():
         top_districts["ranking"] = range(1, len(top_districts) + 1)
         st.markdown('<div class="subtle-block-title">Ranking distrital</div>', unsafe_allow_html=True)
         st.markdown(
-            '<div class="subtle-block-copy">Los distritos de este ranking concentran los tiempos promedio mas altos en dias de semana dentro de la muestra observada.</div>',
+            '<div class="subtle-block-copy">Los distritos de este ranking concentran los tiempos promedio más altos en días de semana dentro de la muestra observada.</div>',
             unsafe_allow_html=True,
         )
         fig_rank = px.bar(
@@ -762,7 +762,7 @@ with st.container():
             orientation="h",
             color_discrete_sequence=[MORADO_2024],
             labels={"weekday_hours": "Horas", "district": "Distrito"},
-            title="Donde el trayecto toma mas tiempo",
+            title="Donde el trayecto toma más tiempo",
         )
         fig_rank.update_traces(marker_line_width=0)
         fig_rank = style_figure(fig_rank)
@@ -776,12 +776,12 @@ st.markdown('<div class="soft-divider"></div>', unsafe_allow_html=True)
 # ==============================
 with st.container():
     section_intro(
-        "Mas alla del promedio",
-        "La cola larga tambien importa",
-        "El promedio resume, pero no agota la historia. Una parte relevante de la distribucion enfrenta trayectos muy largos, por encima del centro de la curva.",
+        "Más allá del promedio",
+        "La cola larga también importa",
+        "El promedio resume, pero no agota la historia. Una parte relevante de la distribución enfrenta trayectos muy largos, por encima del centro de la curva.",
     )
 
-    dist_year = st.selectbox("Ano de la distribucion", [2010, 2024], index=1, key="distribution_year")
+    dist_year = st.selectbox("Año de la distribución", [2010, 2024], index=1, key="distribution_year")
     dist_df = cube.loc[cube["year"].eq(dist_year)].copy()
     bins_df = build_weighted_bins(dist_df["commute_weekday_minutes"], dist_df["expanded_cases"], upper=240, step=5)
     dist_positive = dist_df.loc[dist_df["commute_weekday_minutes"].gt(0)].copy()
@@ -799,14 +799,14 @@ with st.container():
             y="population_share",
             color_discrete_sequence=[MORADO_2024 if dist_year == 2024 else AZUL_2010],
             labels={"bin_mid": "Minutos", "population_share": "Participacion"},
-            title="El promedio no muestra toda la presion del trayecto",
+            title="El promedio no muestra toda la presión del trayecto",
         )
         fig_hist = style_figure(fig_hist)
         st.plotly_chart(fig_hist, width="stretch")
 
     with d2:
         st.markdown(
-            '<div class="editorial-note"><b>Referencias ponderadas.</b> Estos percentiles usan factores de expansion y se calculan solo entre quienes registran traslado positivo en dias de semana.</div>',
+            '<div class="editorial-note"><b>Referencias ponderadas.</b> Estos percentiles usan factores de expansión y se calculan solo entre quienes registran traslado positivo en días de semana.</div>',
             unsafe_allow_html=True,
         )
         st.dataframe(pct_df, width="stretch", hide_index=True)
@@ -817,38 +817,38 @@ st.markdown('<div class="soft-divider"></div>', unsafe_allow_html=True)
 # Seccion 7 - Construccion profesional
 # ==============================
 with st.container():
-    section_intro("Marco de construccion", "", "")
+    section_intro("Marco de construcción", "", "")
 
     t1, t2 = st.columns([1.08, 1])
     with t1:
         st.markdown(
             f'''
             <div class="method-card">
-                <div class="method-title">Marco de construccion</div>
+                <div class="method-title">Marco de construcción</div>
                 <div class="method-copy">
-                    Este tablero parte del documento de trabajo de Nikita Cespedes-Reynaga y replica sus principales indicadores utilizando las bases de la ENUT 2010 y ENUT 2024.
+                    Este tablero parte del documento de trabajo de Nikita Céspedes-Reynaga y replica sus principales indicadores utilizando las bases de la ENUT 2010 y ENUT 2024.
                 </div>
                 <div class="method-copy" style="margin-bottom:1.1rem;">
-                    El objetivo no es reinterpretar los resultados, sino reconstruirlos de forma consistente y hacerlos explorables, manteniendo la logica conceptual del estudio original.
+                    El objetivo no es reinterpretar los resultados, sino reconstruirlos de forma consistente y hacerlos explorables, manteniendo la lógica conceptual del estudio original.
                 </div>
                 <div class="method-label">Fuente</div>
                 <div class="method-value">ENUT 2010 y ENUT 2024, procesadas en Python.</div>
                 <div class="method-label">Documento de referencia</div>
                 <div class="method-value">{PAPER_URL}</div>
-                <div class="method-label">Repositorio (codigo y procesamiento)</div>
+                <div class="method-label">Repositorio (código y procesamiento)</div>
                 <div class="method-value">{REPO_URL}</div>
-                <div class="method-label">Enfoque metodologico</div>
+                <div class="method-label">Enfoque metodológico</div>
                 <ul class="method-list">
-                    <li>Armonizacion de variables entre ambas encuestas (2010-2024)</li>
-                    <li>Construccion de metricas comparables en el tiempo</li>
+                    <li>Armonización de variables entre ambas encuestas (2010-2024)</li>
+                    <li>Construcción de métricas comparables en el tiempo</li>
                     <li>Uso de ponderadores para estimaciones representativas</li>
                     <li>Enfoque en tiempo de traslado al trabajo (ida y vuelta)</li>
-                    <li>Restriccion a observaciones con tiempo de desplazamiento positivo</li>
+                    <li>Restricción a observaciones con tiempo de desplazamiento positivo</li>
                 </ul>
                 <div class="method-label">Nota</div>
                 <div class="method-value" style="margin-bottom:0;">
-                    Los resultados presentados buscan ser consistentes con el documento original, aunque pueden existir diferencias menores derivadas de decisiones de procesamiento, limpieza o agregacion.<br><br>
-                    La intencion es hacer explicito el proceso y permitir su revision, no reemplazar la fuente original.
+                    Los resultados presentados buscan ser consistentes con el documento original, aunque pueden existir diferencias menores derivadas de decisiones de procesamiento, limpieza o agregación.<br><br>
+                    La intención es hacer explícito el proceso y permitir su revisión, no reemplazar la fuente original.
                 </div>
             </div>
             ''',
